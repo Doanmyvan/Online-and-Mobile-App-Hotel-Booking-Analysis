@@ -2,8 +2,9 @@
 ## 🎯Objective: 
 This project analyzes hotel booking data from online and mobile platforms to uncover customer behavior, booking trends, and revenue performance. It focuses on channel performance and promotions to support data-driven pricing and strategic decision-making.
 ## 📄 Case Study: 
-- **Property**: Marriot International
-- **Period**: Q1 2024
+**Dataset theme**: Marriott International online and mobile bookings
+**Period**: Bookings made from 1 January to 31 March 2024 (Q1 2024)
+**Size**: 500 bookings from 483 customers
 ## 🛠️ Tool & Data: 
 - Excel – for data modeling and visualization.
 - Dataset – captures booking behavior of customer at International Marriot hotel focus on online and mobile application in Q1 2024 (including Booking ID, Customer ID, Cancelation Status, Booking Amount, Loyalty Member, etc.),
