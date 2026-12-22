@@ -72,3 +72,7 @@ A total of 483 customers booked through Marriott International’s online and mo
 - Launch **stricter cancellation policy** (eg. No-refund) especially on website channel but **paired with small incentives** (eg. free high-speed Wi-Fi, free room amenities, etc.) to **control the cacellation** and **retain customers** at the same time
 - **Limit deep discounts to low-demand periods** (start & end of month) to protect ADR during peak demand.
 - **Offer instant rewards** (e.g., bonus points or discounts) to convert non-members into loyal customers.
+### ⚠️ Limitations:
+- The dataset has only 500 bookings, so small differences between channels, tiers and discount levels may be due to chance.
+- It has no room inventory, OTA commission or cost data. Occupancy, RevPAR and profit by channel cannot be calculated.
+- A cancellation rate of 48% is high, so the results should be treated as practice findings and not as an industry benchmark.
